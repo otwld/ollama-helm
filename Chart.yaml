@@ -11,15 +11,11 @@ appVersion: 0.40.22
 annotations:
   artifacthub.io/category: ai-machine-learning
   artifacthub.io/changes: |
-    - kind: fixed
-      description: '`service.ipFamilies` and `service.ipFamilyPolicy` no longer break rendering when `knative.enabled` is true'
-    - kind: fixed
-      description: '`revisionHistoryLimit: 0` is no longer replaced by 10 in the Deployment'
+    - kind: changed
+      description: 'upgrade app version to v0.40.22'
       links:
-        - name: Kubernetes Deployment revisionHistoryLimit
-          url: https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#clean-up-policy
-    - kind: fixed
-      description: fix models.clean removing untagged models from models.create
+        - name: 'Ollama release v0.40.22'
+          url: https://github.com/ollama/ollama/releases/tag/v0.40.22
 
 kubeVersion: "^1.16.0-0"
 home: https://ollama.ai/
