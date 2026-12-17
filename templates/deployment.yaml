@@ -209,7 +209,7 @@ spec:
                       {{- $allModels = append $allModels (printf "%s:latest" .name) }}
                     {{- end }}
                     {{- if .template }}
-                    cat <<EOF > {{ include "ollama.modelsMountPath" $ }}/{{ .name }}
+                    cat <<'EOF' > {{ include "ollama.modelsMountPath" $ }}/{{ .name }}
                     {{- .template | nindent 20 }}
                     EOF
                     /bin/ollama create {{ .name }} -f {{ include "ollama.modelsMountPath" $ }}/{{ .name }}

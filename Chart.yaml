@@ -18,6 +18,8 @@ annotations:
           url: https://github.com/ollama/ollama/releases/tag/v0.40.22
     - kind: fixed
       description: 'Several `ollama.models.create` entries with `configMapRef` no longer mount their Modelfiles on the same `/models` path, which the API server rejected'
+    - kind: fixed
+      description: 'An `ollama.models.create` template is written to the Modelfile as is: `$` and backticks are no longer expanded by the shell'
 
 kubeVersion: "^1.16.0-0"
 home: https://ollama.ai/
