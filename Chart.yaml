@@ -12,10 +12,10 @@ annotations:
   artifacthub.io/category: ai-machine-learning
   artifacthub.io/changes: |
     - kind: changed
-      description: 'upgrade app version to v0.40.23'
+      description: 'upgrade app version to v0.40.24'
       links:
-        - name: 'Ollama release v0.40.23'
-          url: https://github.com/ollama/ollama/releases/tag/v0.40.23
+        - name: 'Ollama release v0.40.24'
+          url: https://github.com/ollama/ollama/releases/tag/v0.40.24
     - kind: fixed
       description: 'Several `ollama.models.create` entries with `configMapRef` no longer mount their Modelfiles on the same `/models` path, which the API server rejected'
     - kind: fixed
