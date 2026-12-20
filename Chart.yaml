@@ -6,7 +6,7 @@ type: application
 
 version: 1.99.0
 
-appVersion: 0.40.24
+appVersion: 0.40.25
 
 annotations:
   artifacthub.io/category: ai-machine-learning
